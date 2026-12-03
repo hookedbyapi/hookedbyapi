@@ -2,11 +2,11 @@
 
 I'm a first-year Computer Science student at FH Wiener Neustadt who enjoys building and breaking, often in the opposite order.
 
-Right now, I'm focused on learning enterprise IT through hands-on labs, with the goal of landing an entry-level IT role and gaining professional experience alongside my studies.
+I spend a questionable amount of my free time exploring low-level programming, reverse engineering, networking, and various aspects of cybersecurity.
 
-The projects below reflect the progress I've made and continue to make toward that goal.
+The repositories below contain projects and write-ups that reflect these interests.
 
-Feel free to check them out! 
+Feel free to dereference your curiosity. 
 
 ## 🖥️ Featured IT Projects
 
