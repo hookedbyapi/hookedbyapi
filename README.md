@@ -8,12 +8,4 @@ The repositories below contain projects and write-ups that reflect these interes
 
 Feel free to dereference your curiosity. 
 
-## 🖥️ Featured IT Projects
-
-### [Windows 11 Administration & Troubleshooting](https://github.com/kn1xght/IT-Support/tree/main/Windows)
-Hands-on labs covering Windows 11, user management, NTFS permissions, Event Viewer, services, and troubleshooting.
-
-### [Active Directory & Windows Server](https://github.com/kn1xght/IT-Support/tree/main/Active-Directory)
-Windows Server deployment, network configuration, and Active Directory lab exercises. *(In progress)*
-
 
